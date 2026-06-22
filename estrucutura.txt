@@ -1,0 +1,81 @@
+C:\xampp\htdocs\muebleria-elroble\
+│
+├── app/
+│   ├── Models/
+│   │   ├── Rol.php
+│   │   ├── Usuario.php
+│   │   ├── Categoria.php
+│   │   ├── Marca.php
+│   │   ├── Producto.php
+│   │   ├── Cliente.php
+│   │   ├── Proveedor.php
+│   │   ├── Venta.php
+│   │   ├── DetalleVenta.php
+│   │   ├── CuotaCredito.php
+│   │   ├── Compra.php
+│   │   ├── DetalleCompra.php
+│   │   ├── Cotizacion.php
+│   │   ├── DetalleCotizacion.php
+│   │   └── AjusteInventario.php
+│   │
+│   └── Http/
+│       ├── Controllers/
+│       │   ├── AuthController.php
+│       │   ├── DashboardController.php
+│       │   ├── ProductoController.php
+│       │   ├── VentaController.php
+│       │   ├── CompraController.php
+│       │   ├── InventarioController.php
+│       │   ├── CotizacionController.php
+│       │   ├── ReporteController.php
+│       │   ├── ClienteController.php
+│       │   ├── ProveedorController.php
+│       │   └── UsuarioController.php
+│       │
+│       └── Middleware/
+│           └── CheckRole.php
+│
+├── resources/
+│   └── views/
+│       ├── layouts/
+│       │   └── app.blade.php
+│       ├── auth/
+│       │   ├── login.blade.php
+│       │   └── register.blade.php
+│       ├── dashboard/
+│       │   └── index.blade.php
+│       ├── productos/
+│       │   ├── index.blade.php
+│       │   ├── create.blade.php
+│       │   └── edit.blade.php
+│       ├── ventas/
+│       │   ├── index.blade.php
+│       │   ├── create.blade.php
+│       │   └── show.blade.php
+│       ├── compras/
+│       │   ├── index.blade.php
+│       │   └── create.blade.php
+│       ├── inventario/
+│       │   └── index.blade.php
+│       ├── cotizaciones/
+│       │   ├── index.blade.php
+│       │   └── create.blade.php
+│       ├── reportes/
+│       │   └── index.blade.php
+│       ├── clientes/
+│       │   ├── index.blade.php
+│       │   └── create.blade.php
+│       └── proveedores/
+│           ├── index.blade.php
+│           └── create.blade.php
+│
+├── routes/
+│   └── web.php
+│
+└── database/
+    └── seeders/
+        ├── DatabaseSeeder.php
+        ├── RolSeeder.php
+        ├── CategoriaSeeder.php
+        ├── MarcaSeeder.php
+        └── UsuarioSeeder.php
